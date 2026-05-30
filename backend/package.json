@@ -1,0 +1,13 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Avijit Dey <avijit252005@gmail.com> (https://avijitdey.netlify.app/)",
+  "license": "ISC",
+  "type": "commonjs"
+}
